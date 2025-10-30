@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Routing Protocol using Dijkstra's Algorithm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Routing Protocol Simulation using Dijkstra's Algorithm</h1>
+
+  <div class="card">
+    <label>Enter Number of Nodes: </label>
+    <input type="number" id="nodeCount" placeholder="e.g., 5">
+    <button id="createNodes">Create Nodes</button>
+  </div>
+
+  <div class="card" id="edgeSection" style="display:none;">
+    <label>From:</label>
+    <select id="fromNode"></select>
+
+    <label>To:</label>
+    <select id="toNode"></select>
+
+    <label>Distance:</label>
+    <input type="number" id="edgeWeight" placeholder="e.g., 4" min="1">
+
+    <button id="addEdge">Add Edge</button>
+    <button id="finishEdges">Finish Adding Edges</button>
+  </div>
+
+  <canvas id="graphCanvas" width="750" height="450"></canvas>
+
+  <div class="card" id="runSection" style="display:none;">
+    <label>Select Source Node:</label>
+    <select id="sourceNode"></select>
+    <button id="runDijkstra">Find Shortest Paths</button>
+  </div>
+
+  <div id="outputSection"></div>
+
+  <footer>Developed by Khushi & Krish | Computer Networks Project</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
